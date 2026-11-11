@@ -390,16 +390,6 @@
 
 - rule: General Secret
   file: general-test
-  offender: 'SecretAccessKey": "3b3d576ba5a108c3b7374142bfd02992"'
-  line: 'SecretAccessKey": "3b3d576ba5a108c3b7374142bfd02992" ''notsecret'
-
-- rule: General Secret
-  file: general-test
-  offender: 'SecretAccessKey": "4b3d576ba5a108c3b7374142bfd02992"'
-  line: 'SecretAccessKey": "4b3d576ba5a108c3b7374142bfd02992" notsecret'''
-
-- rule: General Secret
-  file: general-test
   offender: 'SecretAccessKey": "5b3d576ba5a108c3b7374142bfd02992"'
   line: 'SecretAccessKey": "5b3d576ba5a108c3b7374142bfd02992" notsecretyo'
 
@@ -450,16 +440,6 @@
 
 - rule: General Secret
   file: general-test
-  offender: password = '3b3d576ba5a108c3b7374142bfd02992'
-  line: password = '3b3d576ba5a108c3b7374142bfd02992' 'notsecret
-
-- rule: General Secret
-  file: general-test
-  offender: password = '4b3d576ba5a108c3b7374142bfd02992'
-  line: password = '4b3d576ba5a108c3b7374142bfd02992' notsecret'
-
-- rule: General Secret
-  file: general-test
   offender: password = '5b3d576ba5a108c3b7374142bfd02992'
   line: password = '5b3d576ba5a108c3b7374142bfd02992' notsecretyo
 
@@ -495,16 +475,6 @@
 
 - rule: General Secret
   file: general-test
-  offender: secret= '3b3d576ba5a108c3b7374142bfd02992'
-  line: secret= '3b3d576ba5a108c3b7374142bfd02992' 'notsecret
-
-- rule: General Secret
-  file: general-test
-  offender: secret= '4b3d576ba5a108c3b7374142bfd02992'
-  line: secret= '4b3d576ba5a108c3b7374142bfd02992' notsecret'
-
-- rule: General Secret
-  file: general-test
   offender: secret= '5b3d576ba5a108c3b7374142bfd02992'
   line: secret= '5b3d576ba5a108c3b7374142bfd02992' notsecretyo
 
@@ -535,16 +505,6 @@
 
 - rule: General Secret
   file: general-test
-  offender: 'secret_access_key": "3b3d576ba5a108c3b7374142bfd02992"'
-  line: 'secret_access_key": "3b3d576ba5a108c3b7374142bfd02992" ''notsecret'
-
-- rule: General Secret
-  file: general-test
-  offender: 'secret_access_key": "4b3d576ba5a108c3b7374142bfd02992"'
-  line: 'secret_access_key": "4b3d576ba5a108c3b7374142bfd02992" notsecret'''
-
-- rule: General Secret
-  file: general-test
   offender: 'secret_access_key": "5b3d576ba5a108c3b7374142bfd02992"'
   line: 'secret_access_key": "5b3d576ba5a108c3b7374142bfd02992" notsecretyo'
 
@@ -562,16 +522,6 @@
   file: general-test
   offender: 'secret_accesskey": "2b3d576ba5a108c3b7374142bfd02992"'
   line: 'secret_accesskey": "2b3d576ba5a108c3b7374142bfd02992" yonotsecret'
-
-- rule: General Secret
-  file: general-test
-  offender: 'secret_accesskey": "3b3d576ba5a108c3b7374142bfd02992"'
-  line: 'secret_accesskey": "3b3d576ba5a108c3b7374142bfd02992" ''notsecret'
-
-- rule: General Secret
-  file: general-test
-  offender: 'secret_accesskey": "4b3d576ba5a108c3b7374142bfd02992"'
-  line: 'secret_accesskey": "4b3d576ba5a108c3b7374142bfd02992" notsecret'''
 
 - rule: General Secret
   file: general-test
@@ -597,16 +547,6 @@
   file: general-test
   offender: 'secret_key": "2b3d576ba5a108c3b7374142bfd02992"'
   line: 'secret_key": "2b3d576ba5a108c3b7374142bfd02992" yonotsecret'
-
-- rule: General Secret
-  file: general-test
-  offender: 'secret_key": "3b3d576ba5a108c3b7374142bfd02992"'
-  line: 'secret_key": "3b3d576ba5a108c3b7374142bfd02992" ''notsecret'
-
-- rule: General Secret
-  file: general-test
-  offender: 'secret_key": "4b3d576ba5a108c3b7374142bfd02992"'
-  line: 'secret_key": "4b3d576ba5a108c3b7374142bfd02992" notsecret'''
 
 - rule: General Secret
   file: general-test

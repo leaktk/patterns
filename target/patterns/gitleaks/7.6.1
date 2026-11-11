@@ -2,7 +2,7 @@ minVersion = '7.6.1'
 [allowlist]
 description = "Global Allowlist"
 regexes = [
-'''(^|\#|\/\/|\s)notsecret(\s|$)''',
+'''(?i)\b(?:not[\t\x20\-\_]*secret|hashicorpignore)\b''',
 '''gitleaks:allow''',
 ]
 paths = [

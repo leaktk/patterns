@@ -3,7 +3,7 @@ minVersion = '8.27.0'
 description = "Global Allowlist"
 regexTarget = "line"
 regexes = [
-'''(?i)\bnot[\t\x20\-\_]*secret\b'''
+'''(?i)\b(?:not[\t\x20\-\_]*secret|hashicorpignore)\b''',
 ]
 paths = [
 '''(?i)\.(?:[sk]?o|a|bin|bmp|class|css|dat|deb|dll|docx?|ear|exe|gif|img|iso|jar|jpe?g|lib|mp4|pcap|pdf|png|py[co]|pyc|qcow2|raw|rpm|socket|svg|war|xlsx?)$''',

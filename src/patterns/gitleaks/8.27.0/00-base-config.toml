@@ -17,7 +17,9 @@
       #   - not-secret
       #   - not secret
       #
-      '''(?i)\bnot[\t\x20\-\_]*secret\b'''
+      # Also supports HashiCorpIgnore tags
+      #
+      '''(?i)\b(?:not[\t\x20\-\_]*secret|hashicorpignore)\b''',
   ]
 
   paths = [
