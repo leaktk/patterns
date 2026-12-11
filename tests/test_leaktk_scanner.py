@@ -1,4 +1,3 @@
-import hashlib
 import json
 import subprocess
 import yaml
@@ -70,13 +69,6 @@ class TestLeakTKScanner(TestCase):
             }
             for r in response["results"]
         ]
-
-        # Keep the values from the historical signed URL out of the snapshot.
-        for result in actual:
-            if result["location.path"] == "aws/invalid/github-private-user-images-link":
-                for field in ("match", "secret"):
-                    digest = hashlib.sha256(result[field].encode("utf-8")).hexdigest()
-                    result[field] = f"sha256:{digest}"
 
         # Open up the testdata with expected results
         with open(EXPECTED_RESULTS_PATH, "r", encoding="UTF-8") as expected_file:

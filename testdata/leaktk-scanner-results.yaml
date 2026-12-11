@@ -62,18 +62,6 @@
 
 - rule.description: AWS SigV4 Credential Scope
   rule.id: gSirPP9K-c0
-  location.path: aws/invalid/github-private-user-images-link
-  match: sha256:17c29e268e526c5a0f399270bf130689850b7ba3d4d84686ace17ebeddd94a26
-  secret: sha256:c38a0f26807d5c594655bc48a72fbbc0c7d336d7078a246e54f027dd947ad1de
-
-- rule.description: AWS SigV4 Credential Scope
-  rule.id: gSirPP9K-c0
-  location.path: aws/invalid/github-private-user-images-link
-  match: sha256:21aa85d93ab720d292eac8a226a6bdc93e142dfb6b8f68c5fa1cd3ff9b6c24cd
-  secret: sha256:9f4ea99884b7554e9967027f853d68f5f68bfd9875d8a5134e168a28be904242
-
-- rule.description: AWS SigV4 Credential Scope
-  rule.id: gSirPP9K-c0
   location.path: aws/valid/sigv4-query-parameters
   match: '&X-Amz-Credential=ASIAQWERTYUIOP23ASDF%2F20261101%2Fus-east-1%2Fs3%2Faws4_request&'
   secret: ASIAQWERTYUIOP23ASDF%2F20261101%2Fus-east-1%2Fs3%2Faws4_request
@@ -121,12 +109,6 @@
 #
 # AWS SigV4 Signature
 #
-
-- rule.description: AWS SigV4 Signature
-  rule.id: e4fXvCJDLpk
-  location.path: aws/invalid/github-private-user-images-link
-  match: sha256:42cda8aac8e3f9edc0776d4880bf1fec60eff7cf2ec0b49071f7f1da78b9a41a
-  secret: sha256:293855df330deea14c0f86469e9887259f93eb42a541cd78ddb162fbe2d57ba4
 
 - rule.description: AWS SigV4 Signature
   rule.id: e4fXvCJDLpk
@@ -1538,8 +1520,8 @@
 - rule.description: JSON Web Token
   rule.id: hiXy21ky-0g
   location.path: aws/invalid/github-private-user-images-link
-  match: sha256:e4cc86395b53b98524024dce9d9778c1b06152f4e1ed89fe4db88421a9c2e32d
-  secret: sha256:e4cc86395b53b98524024dce9d9778c1b06152f4e1ed89fe4db88421a9c2e32d
+  match: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIiLCJhdWQiOiJwcml2YXRlLXVzZXItaW1hZ2VzIiwia2V5Ijoic3ludGhldGljLWltYWdlIiwiZXhwIjoxNzkzNTM0NzAwLCJuYmYiOjE3OTM1MzQ0MDAsInBhdGgiOiIvMTIzNDU2NzgvMDAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAwP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QVNJQVFXRVJUWVVJT1AyM0FTREYmWC1BbXotRGF0ZT0yMDI2MTEwMVQxMjAwMDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1SRURBQ1RFRCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.lswRzzi7CgKv_VWjN3eFd8n_HVicrse-ipNCcOE1Q0A
+  secret: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIiLCJhdWQiOiJwcml2YXRlLXVzZXItaW1hZ2VzIiwia2V5Ijoic3ludGhldGljLWltYWdlIiwiZXhwIjoxNzkzNTM0NzAwLCJuYmYiOjE3OTM1MzQ0MDAsInBhdGgiOiIvMTIzNDU2NzgvMDAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDAwP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QVNJQVFXRVJUWVVJT1AyM0FTREYmWC1BbXotRGF0ZT0yMDI2MTEwMVQxMjAwMDBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1SRURBQ1RFRCZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QifQ.lswRzzi7CgKv_VWjN3eFd8n_HVicrse-ipNCcOE1Q0A
 
 - rule.description: JSON Web Token
   rule.id: hiXy21ky-0g
