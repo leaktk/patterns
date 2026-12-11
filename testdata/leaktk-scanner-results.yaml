@@ -57,6 +57,96 @@
   secret: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEFUCDlEKEY
 
 #
+# AWS SigV4 Credential Scope
+#
+
+- rule.description: AWS SigV4 Credential Scope
+  rule.id: gSirPP9K-c0
+  location.path: aws/invalid/github-private-user-images-link
+  match: sha256:17c29e268e526c5a0f399270bf130689850b7ba3d4d84686ace17ebeddd94a26
+  secret: sha256:c38a0f26807d5c594655bc48a72fbbc0c7d336d7078a246e54f027dd947ad1de
+
+- rule.description: AWS SigV4 Credential Scope
+  rule.id: gSirPP9K-c0
+  location.path: aws/invalid/github-private-user-images-link
+  match: sha256:21aa85d93ab720d292eac8a226a6bdc93e142dfb6b8f68c5fa1cd3ff9b6c24cd
+  secret: sha256:9f4ea99884b7554e9967027f853d68f5f68bfd9875d8a5134e168a28be904242
+
+- rule.description: AWS SigV4 Credential Scope
+  rule.id: gSirPP9K-c0
+  location.path: aws/valid/sigv4-query-parameters
+  match: '&X-Amz-Credential=ASIAQWERTYUIOP23ASDF%2F20261101%2Fus-east-1%2Fs3%2Faws4_request&'
+  secret: ASIAQWERTYUIOP23ASDF%2F20261101%2Fus-east-1%2Fs3%2Faws4_request
+
+- rule.description: AWS SigV4 Credential Scope
+  rule.id: gSirPP9K-c0
+  location.path: aws/valid/sigv4-query-parameters
+  match: '&X-Amz-Credential=ASIAQWERTYUIOP23ASDF/20261101/us-east-1/s3/aws4_request&'
+  secret: ASIAQWERTYUIOP23ASDF/20261101/us-east-1/s3/aws4_request
+
+- rule.description: AWS SigV4 Credential Scope
+  rule.id: gSirPP9K-c0
+  location.path: aws/valid/sigv4-query-parameters
+  match: ?X-Amz-Credential=ASIAQWERTYUIOP23ASDF/20261101/us-east-1/s3/aws4_request&
+  secret: ASIAQWERTYUIOP23ASDF/20261101/us-east-1/s3/aws4_request
+
+- rule.description: AWS SigV4 Credential Scope
+  rule.id: gSirPP9K-c0
+  location.path: general-test
+  match: '&X-Amz-Credential=A3TGOBTGY4DIMRXMIYGE/20130721/us-east-1/s3/aws4_request&'
+  secret: A3TGOBTGY4DIMRXMIYGE/20130721/us-east-1/s3/aws4_request
+
+#
+# AWS SigV4 Security Token
+#
+
+- rule.description: AWS SigV4 Security Token
+  rule.id: Ar1q57Oda5w
+  location.path: aws/valid/sigv4-query-parameters
+  match: '&X-Amz-Security-Token=oQdjaKAUdFRgw%2FqGgIoIIHE4sMtrAtvJYyiurGvO6aGb26V001lZaR5a9kSS3SrVO2n6Fu02f0ZPEzaXo30a9VugZFjgqAIFp5rNTNSpD8MpsP%2FWjoBpuLXOfyaZ7YCycbqJ5xDt6BUrqRZ5SCD%2BVAaawcSveUWudryiWiW8cuWfje48v3aBXCGotLg%3D&'
+  secret: oQdjaKAUdFRgw%2FqGgIoIIHE4sMtrAtvJYyiurGvO6aGb26V001lZaR5a9kSS3SrVO2n6Fu02f0ZPEzaXo30a9VugZFjgqAIFp5rNTNSpD8MpsP%2FWjoBpuLXOfyaZ7YCycbqJ5xDt6BUrqRZ5SCD%2BVAaawcSveUWudryiWiW8cuWfje48v3aBXCGotLg%3D
+
+- rule.description: AWS SigV4 Security Token
+  rule.id: Ar1q57Oda5w
+  location.path: aws/valid/sigv4-query-parameters
+  match: '&X-Amz-Security-Token=oQdjaKAUdFRgw/qGgIoIIHE4sMtrAtvJYyiurGvO6aGb26V001lZaR5a9kSS3SrVO2n6Fu02f0ZPEzaXo30a9VugZFjgqAIFp5rNTNSpD8MpsP/WjoBpuLXOfyaZ7YCycbqJ5xDt6BUrqRZ5SCD+VAaawcSveUWudryiWiW8cuWfje48v3aBXCGotLg=&'
+  secret: oQdjaKAUdFRgw/qGgIoIIHE4sMtrAtvJYyiurGvO6aGb26V001lZaR5a9kSS3SrVO2n6Fu02f0ZPEzaXo30a9VugZFjgqAIFp5rNTNSpD8MpsP/WjoBpuLXOfyaZ7YCycbqJ5xDt6BUrqRZ5SCD+VAaawcSveUWudryiWiW8cuWfje48v3aBXCGotLg=
+
+- rule.description: AWS SigV4 Security Token
+  rule.id: Ar1q57Oda5w
+  location.path: aws/valid/sigv4-query-parameters
+  match: ?X-Amz-Security-Token=oQdjaKAUdFRgw/qGgIoIIHE4sMtrAtvJYyiurGvO6aGb26V001lZaR5a9kSS3SrVO2n6Fu02f0ZPEzaXo30a9VugZFjgqAIFp5rNTNSpD8MpsP/WjoBpuLXOfyaZ7YCycbqJ5xDt6BUrqRZ5SCD+VAaawcSveUWudryiWiW8cuWfje48v3aBXCGotLg=&
+  secret: oQdjaKAUdFRgw/qGgIoIIHE4sMtrAtvJYyiurGvO6aGb26V001lZaR5a9kSS3SrVO2n6Fu02f0ZPEzaXo30a9VugZFjgqAIFp5rNTNSpD8MpsP/WjoBpuLXOfyaZ7YCycbqJ5xDt6BUrqRZ5SCD+VAaawcSveUWudryiWiW8cuWfje48v3aBXCGotLg=
+
+#
+# AWS SigV4 Signature
+#
+
+- rule.description: AWS SigV4 Signature
+  rule.id: e4fXvCJDLpk
+  location.path: aws/invalid/github-private-user-images-link
+  match: sha256:42cda8aac8e3f9edc0776d4880bf1fec60eff7cf2ec0b49071f7f1da78b9a41a
+  secret: sha256:293855df330deea14c0f86469e9887259f93eb42a541cd78ddb162fbe2d57ba4
+
+- rule.description: AWS SigV4 Signature
+  rule.id: e4fXvCJDLpk
+  location.path: aws/valid/sigv4-query-parameters
+  match: '&X-Amz-Signature=365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c07'
+  secret: 365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c07
+
+- rule.description: AWS SigV4 Signature
+  rule.id: e4fXvCJDLpk
+  location.path: aws/valid/sigv4-query-parameters
+  match: '&X-Amz-Signature=365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c07'
+  secret: 365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c07
+
+- rule.description: AWS SigV4 Signature
+  rule.id: e4fXvCJDLpk
+  location.path: aws/valid/sigv4-query-parameters
+  match: '&X-Amz-Signature=365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c07'
+  secret: 365ca4056ba93c0426407fc33d096b7cd2699517f82c23402665e7af65f97c07
+
+#
 # ArgoCD JWT
 #
 
@@ -1448,8 +1538,8 @@
 - rule.description: JSON Web Token
   rule.id: hiXy21ky-0g
   location.path: aws/invalid/github-private-user-images-link
-  match: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDE2MzM3NDMsIm5iZiI6MTc0MTYzMzQ0MywicGF0aCI6Ii8xNTAzNDk0My8zMzkzNzMxOTQtNzZjMzBhODUtODg3Yi00N2NhLTk5NTYtMTdhOGU1NWM2YzQxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzEwVDE5MDQwM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWNhNjg5YjI5ZTIzOGUwOTkxYmU2NDJmZTVkZWFjMjkxYmRiMjNlYTA2YzBkNzNjOWViODNjYWRhMTAwMGJjNGMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0._eZJ2N4z96Vo_OVMpMAeoStZJz3DG2PTLYXrxUBN3DA
-  secret: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDE2MzM3NDMsIm5iZiI6MTc0MTYzMzQ0MywicGF0aCI6Ii8xNTAzNDk0My8zMzkzNzMxOTQtNzZjMzBhODUtODg3Yi00N2NhLTk5NTYtMTdhOGU1NWM2YzQxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzEwVDE5MDQwM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWNhNjg5YjI5ZTIzOGUwOTkxYmU2NDJmZTVkZWFjMjkxYmRiMjNlYTA2YzBkNzNjOWViODNjYWRhMTAwMGJjNGMmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0._eZJ2N4z96Vo_OVMpMAeoStZJz3DG2PTLYXrxUBN3DA
+  match: sha256:e4cc86395b53b98524024dce9d9778c1b06152f4e1ed89fe4db88421a9c2e32d
+  secret: sha256:e4cc86395b53b98524024dce9d9778c1b06152f4e1ed89fe4db88421a9c2e32d
 
 - rule.description: JSON Web Token
   rule.id: hiXy21ky-0g
